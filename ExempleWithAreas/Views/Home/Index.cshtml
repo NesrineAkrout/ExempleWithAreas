@@ -1,0 +1,18 @@
+﻿<h1>Exemple avec Areas</h1>
+
+<p>Choisissez une zone :</p>
+
+<ul>
+    <li>
+        <a asp-area="Admin" asp-controller="Dashboard" asp-action="Index">
+            Espace Admin
+        </a>
+    </li>
+
+    <li>
+        <a asp-area="User" asp-controller="Profile" asp-action="Index">
+            Espace Utilisateur
+        </a>
+    </li>
+</ul>
+<p> @(DateTime.Now-TimeSpan.FromDays(7))</p>
